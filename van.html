@@ -31,7 +31,7 @@
   <div class="slides">
 
     <div class="slide">
-      <div class="slide-image" style="background-image: url('images/van/interior-overview.jpg')"></div>
+      <div class="slide-image" style="background-image: url('images/van-web/overview/04.jpg')"></div>
       <div class="slide-caption">
         <h2>The Van</h2>
         <p>A 2015 Sprinter 2500 high-roof, chosen for its reliability, parts availability, and room to build.</p>
@@ -39,7 +39,7 @@
     </div>
 
     <div class="slide">
-      <div class="slide-image"></div>
+      <div class="slide-image" style="background-image: url('images/van-web/overview/01.jpg')"></div>
       <div class="slide-caption">
         <h2>The Build</h2>
         <p>Stripped to bare metal and rebuilt from the ground up — insulation, framing, electrical, plumbing, and finish work done by hand.</p>
@@ -47,23 +47,15 @@
     </div>
 
     <div class="slide">
-      <div class="slide-image" style="background-image: url('images/van/kitchen.jpg')"></div>
+      <div class="slide-image" style="background-image: url('images/van-web/overview/06.jpg')"></div>
       <div class="slide-caption">
-        <h2>Power System</h2>
-        <p>Solar and battery setup sized for full off-grid capability — running lights, refrigeration, devices, and more without shore power.</p>
+        <h2>Kitchen</h2>
+        <p>A three-burner cooktop and oven on propane, with a 20lb tank that lasts for months.</p>
       </div>
     </div>
 
     <div class="slide">
-      <div class="slide-image" style="background-image: url('images/van/bedroom.jpg')"></div>
-      <div class="slide-caption">
-        <h2>Water System</h2>
-        <p>Onboard fresh and grey water with a pressurized pump system, designed for efficiency and easy refilling in the field.</p>
-      </div>
-    </div>
-
-    <div class="slide">
-      <div class="slide-image" style="background-image: url('images/van/night-lights.jpg')"></div>
+      <div class="slide-image" style="background-image: url('images/van-web/overview/07.jpg')"></div>
       <div class="slide-caption">
         <h2>Living Space</h2>
         <p>Compact and functional — a bed, kitchen, storage, and workspace all within reach, built to feel like home anywhere.</p>
@@ -71,13 +63,232 @@
     </div>
 
     <div class="slide">
-      <div class="slide-image" style="background-image: url('images/van/on-the-road.jpg')"></div>
+      <div class="slide-image" style="background-image: url('images/van-web/overview/03.jpg')"></div>
       <div class="slide-caption">
         <h2>On the Road</h2>
         <p>Built for remote wilderness stays. Park it, shut it off, and stay as long as the food and water hold out.</p>
       </div>
     </div>
 
+  </div>
+
+  <main class="writeup">
+
+    <div class="toc">
+      <p class="toc-label">The Build, Section by Section</p>
+      <ol>
+        <li><a href="#insulation">Insulation</a></li>
+        <li><a href="#electrical">Electrical</a></li>
+        <li><a href="#climate">Climate Control</a></li>
+        <li><a href="#propane">Propane</a></li>
+        <li><a href="#interior">Interior</a></li>
+        <li><a href="#wishlist">Next Time</a></li>
+      </ol>
+    </div>
+
+    <!-- INSULATION -->
+    <section id="insulation" class="chapter">
+      <h2>Insulation</h2>
+      <p>We insulated the Sprinter using all three common methods — rigid foam panels, Thinsulate, and spray foam — not out of some calculated hybrid strategy, but because we were figuring it out as we went. Rigid closed-cell foam panels went on the large flat wall sections, where they offer the highest R-value per inch and cover area quickly. Thinsulate was stuffed into cavities where rigid panels can't conform. Spray foam filled the remaining crevices and also served as the adhesive for the rigid panels themselves.</p>
+      <p>A word on foam type: open-cell spray foam might seem like a reasonable option, but it's porous to moisture — in an environment where condensation is a constant battle, that's an invitation for mold. Closed-cell only.</p>
+      <p>One painful lesson: we used spray foam to adhere the rigid panels to the metal walls, and in some areas the foam expanded more than expected, pushing panels past flush. The fix was sanding them back down — slow, dusty, miserable work that's also not great for the environment. If we were doing it again, we'd have the entire van professionally sprayed with closed-cell foam from the start. Full coverage, no bare metal, no sanding, in far less time. Worth every penny.</p>
+      <div class="gallery">
+        <img src="images/van-web/insulation/03.jpg" alt="Rigid foam panel fitted into the rear door" loading="lazy" />
+        <img src="images/van-web/insulation/06.jpg" alt="Ceiling panels clamped while the spray foam sets" loading="lazy" />
+        <img src="images/van-web/insulation/07.jpg" alt="Thinsulate and foil-faced insulation on the walls" loading="lazy" />
+        <img src="images/van-web/insulation/10.jpg" alt="Rigid foam laid across the floor" loading="lazy" />
+        <img src="images/van-web/insulation/02.jpg" alt="Snow on the roof during the winter build" loading="lazy" />
+      </div>
+    </section>
+
+    <!-- ELECTRICAL -->
+    <section id="electrical" class="chapter">
+      <h2>Electrical</h2>
+      <p>The van was designed for fully off-grid operation, with one guiding principle: you should rarely have to think about power. Three independent charging sources — 600W of rooftop solar, a Sterling Power DC-DC charger drawing from the alternator while driving, and a 110V shore power converter for hookups — keep the batteries topped up from wherever the van happens to be. The redundancy is the feature. 99.9% of the time, power is just there. That other 0.1% is a week of overcast skies, a stationary van, and too many hours on the laptop — at which point you become briefly and intimately acquainted with the Victron Battery Monitoring System app.</p>
+      <blockquote>"UNLIMITED POWER" ...sort of</blockquote>
+
+      <h3>Batteries</h3>
+      <p>The bank is two Battle Born 100Ah 12V LiFePO4 batteries wired in parallel, giving 200Ah of total capacity — though that number understates the real advantage over lead-acid. A lead-acid battery of equivalent rated capacity can only be safely discharged to around 50% before you start damaging the cells, making a "100Ah" lead-acid effectively a 50Ah battery in practice. LiFePO4 chemistry has no such limitation — the full rated capacity is genuinely usable, giving the Battle Born bank roughly double the effective capacity of an equivalent lead-acid setup.</p>
+      <p>The choice also reflects a preference for longevity over short-term economics. Battle Born rates their cells at 3,000–5,000 deep discharge cycles, translating to roughly 10–15 years of service life, after which the batteries don't suddenly fail but gradually hold less charge — retaining around 70–80% of original capacity at the ten year mark. Each battery includes a built-in Battery Management System (BMS) protecting against overcharge, over-discharge, short circuits, and temperature extremes. The system is paired with a Victron BMS with smartphone integration, so state of charge is always a glance away from anywhere near the van. And because the triple charging system means the batteries are rarely drawn down deeply before being topped back up, real-world cycle wear stays well below what the rated specifications assume — in systems like this one, the batteries are more likely to age over time than to wear out from use.</p>
+
+      <h3>Power Draws</h3>
+      <p>The AC is the dominant draw by a wide margin when it runs — 700–900W at rated load — but the 600W solar array was sized with this in mind. On a clear summer day, solar production comes close to cancelling the AC load entirely, meaning the batteries are barely touched. Winter tells the opposite story: the diesel heater runs nearly continuously on the coldest days, steadily sipping power. Draw is tiny compared to the AC — and even at 40% of summer output, the solar array produces more than enough to cover it on a moderately clear day. The system was designed around the seasons, not just the specs.</p>
+
+      <h3>Inverter</h3>
+      <p>The inverter is a 375VA unit — deliberately on the smaller side. It handles laptop charging, the water pump, and a small kettle. A larger inverter would have created false confidence about what 200Ah of batteries can actually sustain, undercutting the whole don't-think-about-power philosophy. Right-sizing the inverter was as much a design decision as right-sizing anything else.</p>
+
+      <h3>Removable Maintenance Access Panels</h3>
+      <p>The electrical system is accessible through full-removal panels designed for fast, unobstructed access. Each panel is captured at the bottom by a small ledge and secured at the top by a single latch. Pulling the latch releases the panel completely — no tools, no fasteners, one motion.</p>
+      <p>The decision to make the panels fully removable rather than hinged was intentional. A hinged panel would restrict access, forcing you to work around the door edge, limiting sightlines, and making it harder to reach the full width of the system. With the panel out entirely, the electrical system is completely exposed — you can see everything at once, use both hands freely, and make changes or repairs quickly.</p>
+      <div class="gallery">
+        <img src="images/van-web/electric/01.jpg" alt="Battery bank and electrical panel with the access panel removed" loading="lazy" />
+        <img src="images/van-web/electric/02.jpg" alt="Electrical bay under the bed" loading="lazy" />
+        <img src="images/van-web/electric/05.jpg" alt="Victron inverter mounted in the electrical bay" loading="lazy" />
+        <img src="images/van-web/electric/03.jpg" alt="600W of solar panels on the roof" loading="lazy" />
+        <img src="images/van-web/electric/11.jpg" alt="Solar array installed on the roof" loading="lazy" />
+        <img src="images/van-web/electric/06.jpg" alt="Electrical bay enclosure before the panels went on" loading="lazy" />
+      </div>
+    </section>
+
+    <!-- CLIMATE -->
+    <section id="climate" class="chapter">
+      <h2>Climate Control</h2>
+      <p>A van is a small metal box. Metal conducts heat and cold efficiently, and small spaces accumulate moisture fast — every breath you exhale, every pot of water you boil, every wet jacket you bring inside adds to the humidity load. Left unmanaged, that moisture condenses on cold metal surfaces and creates mildew, mold, and rust. Climate control in a van isn't just about comfort — it's about keeping the interior habitable and the structure sound.</p>
+      <p>The system has three components: a mini-split air conditioner, a diesel heater, and a roof vent fan. They are largely independent, each with a distinct role, and together they cover every condition the van is likely to encounter.</p>
+
+      <h3>Cooling — 12V Mini-Split AC (EAC001.32)</h3>
+      <p>The decision to use a mini-split over other cooling options came down to efficiency. A 12V DC compressor driving a split system — condenser outside, evaporator inside — is simply the most efficient way to move heat out of a small space. Window units pack everything into one box, mixing the hot and cold sides and losing efficiency in the process. Portable units are worse still, typically running on AC power through an inverter and providing almost no separation between the hot and cold sides. Cooling efficiency is measured by SEER rating — cooling output per watt consumed, higher is better. Most mini-splits score 20 or above; window units typically land around 10. That's roughly half the electricity for equivalent cooling. In a van where every amp-hour is finite, that gap is the whole argument.</p>
+      <p>The specific unit — a no-brand Chinese split system — was chosen largely by elimination. At the time of the build, it was one of the only 12V units that installed directly into the door without ducting, with an evaporator fan positioned to blow over the bed even in couch configuration. It would have been worth paying twice the price for a named brand with proper documentation and quality control. That unit simply didn't exist.</p>
+      <p>The AC also functions as a dehumidifier — a meaningful secondary benefit in a moisture-prone environment. While it runs, ventilation is unnecessary and counterproductive; the unit is managing the air already.</p>
+      <p>The unit performs its core function adequately, but its shortcomings are real. The lack of a variable speed compressor means it cycles on and off at full blast to maintain temperature — inefficient, loud, and disruptive to sleep. A slow refrigerant and oil leak from one of the fill valves is both an environmental concern and a practical headache, since refilling introduces the risk of incorrect charge, oil levels and contamination. And because it is a generic unit sold under various brand names with minor variations, sourcing technical information or spare parts is genuinely difficult. It's a little mysterious, and that's not a comfortable position with a critical system. Next time, the investment in a proper unit would be worth it — and hopefully by then, one will exist.</p>
+      <div class="gallery">
+        <img src="images/van-web/electric/08.jpg" alt="Mini-split condenser mounted on the outside of the rear door" loading="lazy" />
+        <img src="images/van-web/electric/07.jpg" alt="Mini-split evaporator mounted on the inside of the rear door" loading="lazy" />
+        <img src="images/van-web/electric/10.jpg" alt="Evaporator install with the door panel off" loading="lazy" />
+      </div>
+
+      <h3>Heating — Espar Airtronic S2 D2L 12V Diesel Heater</h3>
+      <p class="lede">Diesel is the best available fuel for vehicle heating, and it isn't particularly close.</p>
+      <p>Heating is an extraordinarily energy-intensive process. The battery bank does not have nearly the energy density to support a full day of heating in even moderately cold conditions — and solar in winter produces nowhere near enough power to run even the most efficient heat pump, let alone resistive heating. Electricity is simply not a viable primary heat source in this context.</p>
+      <p>Propane seems like a reasonable alternative until you consider the combustion chemistry. Burning propane produces water vapor as a byproduct, which immediately condenses on every cold metal surface inside the van. At best it's a mildew hazard; at worst it accelerates the exact structural problems that the entire climate system exists to prevent.</p>
+      <p>Diesel has none of these problems. It is the most energy-dense fuel available for the purpose — more so than propane, more so than gasoline — and its combustion produces no moisture that enters the cabin. The Espar draws directly from the van's own diesel tank, which on a Mercedes Sprinter comes with an external tap. It slots perfectly into the overarching design philosophy of the build: get out there and stay out there, self-sufficient, without having to think too much about it. The fuel that moves the van also heats it.</p>
+      <p>The heater works by drawing diesel via a small metering pump, atomizing it through a fine mesh screen, and burning it in a sealed combustion chamber. Combustion products vent outside. The heat produced warms an integrated heat exchanger, which heats the surrounding air, which is then circulated into the van by a powerful fan. It sips fuel — enough to run for days on what the tank barely notices — and produces serious, enveloping heat.</p>
+      <p>Getting to reliable operation required some education, some of it expensive.</p>
+      <p>The first failure was a metering pump — likely a manufacturing defect. These pumps are extraordinarily precise and delicate instruments; any contamination or mechanical failure stops the heater entirely. A second failure was self-inflicted: during a fuel filter replacement, a small amount of metal contamination entered the pump and caused it to seize. A spare pump lives in the van permanently now. Replacement is straightforward once you know what you're doing.</p>
+      <p>The second issue was a clogged atomizer screen — the fine mesh responsible for misting fuel for efficient combustion. When it becomes fouled, the heater burns inefficiently, producing significant smoke. The fix is simple — replace the screen, ideally annually.</p>
+      <aside class="tip"><strong>Pro tip for Espar owners:</strong> run the unit periodically on kerosene at full blast. Kerosene burns hotter and cleaner than diesel, and the elevated combustion temperature burns off the carbon buildup that naturally accumulates in the chamber over time.</aside>
+      <p>The heater and the roof vent necessarily coexist in winter — moisture still needs to be managed even when it's cold, and exhaust ventilation is the primary tool. Some heated air is lost in the process, which is an unavoidable tradeoff short of installing a dedicated dehumidifier. On the coldest days, when the thermal penalty of ventilating is highest, frost on interior surfaces is sometimes simply accepted.</p>
+      <p>The Espar is wonderful when it works, which it mostly does these days. That qualifier has been earned — and so has the confidence behind it.</p>
+
+      <h3>Ventilation — AirPlus Deluxe Roof Vent Fan</h3>
+      <p>Moisture control is the unglamorous core of van habitation. Two people breathing in a sealed metal box overnight generate enough humidity to condense on every cold surface by morning. Cooking accelerates it. Wet gear compounds it. The roof vent fan is the primary defense — running in exhaust mode, pulling moist warm air up and out before it can find a cold surface to settle on.</p>
+      <p>The AirPlus replaced an original MaxxAir, and the difference is immediately apparent. The MaxxAir was memorably squeaky. The AirPlus brushless motor is as quiet as the air it moves — genuinely whisper quiet in a way that makes the previous fan seem almost comical in retrospect.</p>
+      <p>Beyond noise, the AirPlus adds automatic lid positioning — raised for airflow, lowered for driving aerodynamics — replacing manual operation. A thermostat mode monitors interior temperature and shuts the fan off automatically when the target is reached, which is genuinely useful on sunny days when the air is comfortable but solar gain is pushing the interior up. An RF remote handles most interactions without leaving the bed.</p>
+      <p>The fan was positioned above the bed — partly for nighttime cooling in intake mode, partly because that placement allows more solar panel real estate on the roof. The intake cooling effect is real but less dramatic than anticipated. In a future build, relocating the vent to the top of the rear door and giving the entire roof to solar would be worth considering, as would positioning it directly above the cooktop for more targeted smoke extraction.</p>
+      <p>Then there are the quirks. The control panel indicator lights have no touch-to-wake behavior — they are either always on or always off, with no middle ground. Adjusting the fan at night without illuminating the entire sleeping area is an unnecessary frustration. The RF remote has developed its own problem: the screen stays permanently illuminated, draining its battery rapidly. Two small oversights that together make a near-perfect product merely good.</p>
+      <p>It is otherwise excellent — quiet, capable, and thoughtfully designed in almost every respect. A second version with these issues resolved would be an easy recommendation without reservation. As it stands it remains likely the best unit currently available, which says as much about the competition as it does about the AirPlus.</p>
+      <div class="gallery">
+        <img src="images/van-web/ventilation/09.jpg" alt="Cutting the roof vent opening with a jigsaw" loading="lazy" />
+        <img src="images/van-web/ventilation/07.jpg" alt="Roof vent opening taped out on the roof" loading="lazy" />
+        <img src="images/van-web/ventilation/08.jpg" alt="Roof vent frame clamped in place from inside" loading="lazy" />
+      </div>
+    </section>
+
+    <!-- PROPANE -->
+    <section id="propane" class="chapter">
+      <h2>Propane</h2>
+      <p>Propane on this build is primarily for cooking. A Flame King 20lb horizontal steel tank lives under the bed, oriented horizontally to fit the available space. The tank enclosure is vented directly through the floor of the van to open air — the primary safety feature, ensuring that any leak from the tank cannot accumulate inside the vehicle and instead escapes harmlessly to the outside. A solenoid valve controlled by a toggle switch near the stove provides a secondary layer of safety: when unpowered the valve closes, meaning propane cannot enter the interior of the van unless actively enabled.</p>
+      <p>The tank feeds a Dometic R31 Series 3-burner cooktop and oven. The stovetop sees the most use day to day, but the oven gets used too — more than you might expect in a van. A 20lb tank lasts months under normal use, which fits the overarching design philosophy: fill it and forget it.</p>
+      <div class="gallery">
+        <img src="images/van-web/propane/01.jpg" alt="Propane tank enclosure under the bed" loading="lazy" />
+        <img src="images/van-web/propane/02.jpg" alt="Closed propane tank enclosure" loading="lazy" />
+        <img src="images/van-web/overview/06.jpg" alt="Dometic three-burner cooktop and oven in the kitchen" loading="lazy" />
+      </div>
+
+      <h3>The Shenandoah Chocolate Cake</h3>
+      <p>Propane also serves as a redundant heat source in a pinch — a role it proved on the first weekend of February 2026, in the parking lot at mile zero of Skyline Drive at the entrance to Shenandoah National Park.</p>
+      <p>The park was closed. The area had been walloped by a blizzard the week prior and was still largely snowed in and iced over. We had driven up from North Carolina to dodge a different storm bearing down on that area — one of three we navigated around that season during an unusually brutal La Niña winter with a collapsed polar vortex. We arrived late, hiked, settled in for the night with the Espar set to 60°F (15°C) and cranking away. No issues.</p>
+      <p>Until around 6am, when the interior had dropped to the high 40s°F (around 9°C) and the heater wasn't responding.</p>
+      <p>Diesel gels. At sufficiently low temperatures it becomes viscous enough that the metering pump can no longer move it. We had fueled up in North Carolina, which under normal conditions has no reason to stock winter blend diesel. These were not normal conditions. Standard summer blend fuel, sitting in a tank on a mountain in February with a low of 7°F.</p>
+      <p class="lede">But we had propane, and we had a recipe.</p>
+      <p>A chocolate cake — with chocolate icing — baked through a cold morning in a snowed-in parking lot. It came out a little dry. Nobody cared. The oven kept the van comfortable while the daytime temperature rose enough to ungel the diesel, we ate like fat kids, and by midday we were out hiking again. Under different circumstances — further from civilization, deeper into winter — the outcome could have been far less comfortable. The propane was there when it needed to be.</p>
+      <p>The fix going forward is simple awareness. Winter blend diesel is available wherever winter is a genuine seasonal concern — Ohio yes, North Carolina not typically. If you're heading somewhere cold, fuel up somewhere cold, or carry an additive. No need to keep one in the van permanently. Just think ahead. The propane is there for when you don't.</p>
+
+      <h3>Why Not Induction?</h3>
+      <p>The electric alternative was considered seriously — a beefed up battery bank, an induction cooktop, an air fryer. Clean, simple, no combustion inside the vehicle. On paper it has appeal.</p>
+      <p>The numbers gave us pause.</p>
+      <div class="stats">
+        <div><span class="stat-num">121 kWh</span><span class="stat-label">in one 20lb propane tank, about $20 to fill</span></div>
+        <div><span class="stat-num">2.4 kWh</span><span class="stat-label">in the whole 200Ah battery bank</span></div>
+        <div><span class="stat-num">750 Wh</span><span class="stat-label">for one 30-minute induction dinner</span></div>
+      </div>
+      <p>A 20lb propane tank contains approximately 121 kWh of energy — the equivalent of 100 Battle Born 100Ah batteries worth of storage, in a cylinder that fits under a bed and costs around $20 to fill. A single induction burner draws around 1,500W — run for 30 minutes that's 750Wh, or 62Ah at 12V. Nearly a third of the entire battery bank, every time you make dinner. Four sessions a week adds up to 3,000Wh — more than the full 2,400Wh bank, every single week, just for cooking. That's before the AC, the fridge, the lights, or anything else.</p>
+      <p>Could it have worked? With a doubled battery bank — probably yes, the math starts to pencil out. For a second build it would be worth serious consideration. At the time, the economics were the deciding factor: at roughly $1,000 per 100Ah unit, expanding the battery bank to support electric cooking is an expensive solution to a problem that a $20 propane refill solves neatly.</p>
+      <p>It's also worth being honest about the cooking experience in a van generally, regardless of fuel source. In summer, cooking inside adds heat to an already hot space — induction would mitigate this significantly since it heats only the pan, but the appeal of cooking outside grows considerably when the temperature climbs. We carry a skillet accessory for our Solo Stove for exactly this reason. In winter, the need to ventilate while cooking means opening the fan and losing heat — you cook fast and you freeze slightly. And year-round, cooking smoke has a way of finding its way into your clothes and living there.</p>
+
+      <h3>A Note on Safety</h3>
+      <p>None of this is to say propane is without risk. The solenoid cutoff and the floor venting are meaningful safety measures, but they don't change the fundamental reality: a pressurized cylinder of flammable gas lives under the bed. In the event of a significant collision in the right area of the van, the risk of a leak is non-negligible. It would take a serious impact, but the risk is not zero.</p>
+      <p>There are also practical legal restrictions. Vehicles carrying propane are prohibited from certain tunnels and bridges — in the New York City area this means the Lincoln and Holland Tunnels (among others) are off limits, requiring a reroute to the upper level of the George Washington Bridge. It's a manageable inconvenience.</p>
+      <p>The risk is accepted. Day to day it occupies about as much mental space as the gas tank — which is to say, almost none. Worth weighing all the tradeoffs when considering a new build.</p>
+    </section>
+
+    <!-- INTERIOR (notes, still being written up) -->
+    <section id="interior" class="chapter">
+      <h2>Interior</h2>
+      <p class="note">These sections are still being written up. For now, the photos and the short version.</p>
+
+      <h3>Cabinets</h3>
+      <div class="gallery">
+        <img src="images/van-web/cabinets/05.jpg" alt="3D model of the kitchen cabinet with drawers open" loading="lazy" />
+        <img src="images/van-web/cabinets/01.jpg" alt="3D model of the kitchen cabinet with sink and oven" loading="lazy" />
+        <img src="images/van-web/cabinets/02.jpg" alt="Upper cabinet carcass before install" loading="lazy" />
+        <img src="images/van-web/cabinets/03.jpg" alt="Kitchen cabinets going in under the window" loading="lazy" />
+        <img src="images/van-web/cabinets/06.jpg" alt="Tall storage cabinet" loading="lazy" />
+        <img src="images/van-web/cabinets/07.jpg" alt="Butcher block countertop" loading="lazy" />
+      </div>
+
+      <h3>Bed</h3>
+      <p>Converts between couch and bed. The honest review: side sleeping doesn't work on it.</p>
+      <div class="gallery">
+        <img src="images/van-web/bed/02.jpg" alt="Slatted platform bed in bed configuration" loading="lazy" />
+        <img src="images/van-web/bed/01.jpg" alt="Platform bed in couch configuration" loading="lazy" />
+        <img src="images/van-web/overview/05.jpg" alt="Bed made up as a couch" loading="lazy" />
+      </div>
+
+      <h3>Magnetic Ceiling and Wall Paneling</h3>
+      <p>Tongue-and-groove cedar throughout. What I'd do differently: glue the cedar to 1/4" paneling so each section is easily removable, and rig the lights with a quick disconnect per panel so the panels can still come down after the lights are installed.</p>
+      <div class="gallery">
+        <img src="images/van-web/ceiling-walls/01.jpg" alt="Cedar paneling on the rear door" loading="lazy" />
+        <img src="images/van-web/ceiling-walls/02.jpg" alt="Cedar wall and ceiling going up" loading="lazy" />
+        <img src="images/van-web/ceiling-walls/03.jpg" alt="Cedar ceiling seen from the side door" loading="lazy" />
+      </div>
+
+      <h3>Lighting</h3>
+      <p>Enough light, mostly. If I did it again I'd put the sleeping quarters on their own circuit. Too many fights about whether the lights should be on or off.</p>
+      <div class="gallery">
+        <img src="images/van-web/lighting/02.jpg" alt="Wiring a ceiling light" loading="lazy" />
+        <img src="images/van-web/lighting/01.jpg" alt="Ceiling light wiring run through the cedar" loading="lazy" />
+        <img src="images/van-web/overview/07.jpg" alt="Color-changing accent lights at night" loading="lazy" />
+      </div>
+
+      <h3>Plumbing</h3>
+      <div class="gallery">
+        <img src="images/van-web/plumbing/02.jpg" alt="Water tank and drain plumbing behind the cabinets" loading="lazy" />
+        <img src="images/van-web/plumbing/03.jpg" alt="Water filter housing" loading="lazy" />
+        <img src="images/van-web/plumbing/01.jpg" alt="Rear of the van during plumbing work" loading="lazy" />
+      </div>
+
+      <h3>Floor</h3>
+      <p>Premium vinyl planks. They look good but transfer way too much heat, which makes for cold feet in the winter. Carpet next time?</p>
+      <div class="gallery">
+        <img src="images/van-web/flooring/01.jpg" alt="Subfloor going in" loading="lazy" />
+        <img src="images/van-web/flooring/02.jpg" alt="Vinyl plank sample on the subfloor" loading="lazy" />
+      </div>
+
+      <h3>Windows</h3>
+      <p>Love them. Maybe another one on the passenger side?</p>
+      <div class="gallery">
+        <img src="images/van-web/ventilation/02.jpg" alt="Looking out through the freshly cut window opening" loading="lazy" />
+        <img src="images/van-web/ventilation/03.jpg" alt="Window frame being set in place" loading="lazy" />
+        <img src="images/van-web/ventilation/06.jpg" alt="Finished kitchen window above the counter" loading="lazy" />
+      </div>
+    </section>
+
+    <!-- WISHLIST -->
+    <section id="wishlist" class="chapter">
+      <h2>Next Time</h2>
+      <p>Thoughts and wishes for a future build:</p>
+      <ul class="wishlist">
+        <li>An integrated undermount generator that feeds from the fuel tanks.</li>
+        <li>A reliable, durable heat pump that does both heating and cooling, with a variable compressor and a dehumidifier mode.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <div class="lightbox" hidden>
+    <img alt="" />
+    <p class="lightbox-caption"></p>
   </div>
 
   <footer>
