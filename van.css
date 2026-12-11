@@ -89,19 +89,6 @@
   max-width: 480px;
 }
 
-/* No image placeholder */
-.slide-image::before {
-  content: 'Image coming soon';
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--border);
-  font-size: 0.85rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
 
 /* Write-up */
 .writeup {
